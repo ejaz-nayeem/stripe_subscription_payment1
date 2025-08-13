@@ -1,4 +1,4 @@
-# this is stripe payment.
+# this is stripe subscription payment.
 it is subscription payment method.
 which means it is monthly based .
 it is Basic plan subscription.
